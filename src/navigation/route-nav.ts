@@ -1,0 +1,21 @@
+export const ROUTE = {
+  onboarding: 'onboarding',
+  home: 'home',
+  dashboard: 'dashboard',
+  login: 'login',
+  signup: 'signup',
+  camera: 'camera',
+  chat: 'chat',
+  chatList: 'chat-list',
+  leadsList: 'leads-list',
+  addLeads: 'add-leads',
+  editLeads: 'edit-leads',
+  galleryDetail: 'gallery-detail',
+  editGalleryDetail: 'edit-gallery-detail',
+  notification: 'notification',
+  leadDetails: 'lead-details',
+  declinedLeads: 'declined-leads',
+  map: 'map',
+  fullScreenNotification: 'full-screen-notification',
+} as const;
+

@@ -1,0 +1,38 @@
+diff --git a/node_modules/react-native-text-recognition/android/build.gradle b/node_modules/react-native-text-recognition/android/build.gradle
+index b76e895..b348f60 100644
+--- a/node_modules/react-native-text-recognition/android/build.gradle
++++ b/node_modules/react-native-text-recognition/android/build.gradle
+@@ -2,7 +2,7 @@ buildscript {
+     if (project == rootProject) {
+         repositories {
+             google()
+-            jcenter()
++            mavenCentral()
+         }
+ 
+         dependencies {
+@@ -18,11 +18,11 @@ def safeExtGet(prop, fallback) {
+ }
+ 
+ android {
+-    compileSdkVersion safeExtGet('TextRecognition_compileSdkVersion', 29)
+-    buildToolsVersion safeExtGet('TextRecognition_buildToolsVersion', '29.0.2')
++    compileSdkVersion safeExtGet('TextRecognition_compileSdkVersion', 34)
++    buildToolsVersion safeExtGet('TextRecognition_buildToolsVersion', '35.0.0')
+     defaultConfig {
+-        minSdkVersion safeExtGet('TextRecognition_minSdkVersion', 16)
+-        targetSdkVersion safeExtGet('TextRecognition_targetSdkVersion', 29)
++        minSdkVersion safeExtGet('TextRecognition_minSdkVersion', 24)
++        targetSdkVersion safeExtGet('TextRecognition_targetSdkVersion', 34)
+         versionCode 1
+         versionName "1.0"
+ 
+@@ -49,7 +49,7 @@ repositories {
+         url("$rootDir/../node_modules/react-native/android")
+     }
+     google()
+-    jcenter()
++    mavenCentral()
+     mavenCentral()
+ }
+ 
