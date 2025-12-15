@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+	<!-- App Info -->
+	<key>CFBundleDisplayName</key>
+	<string>OCRCaptureProject</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+
+	<!-- React Native -->
+	<key>RCTNewArchEnabled</key>
+	<true/>
+
+	<!-- App Transport Security -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<false/>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+
+	<!-- ===================== -->
+	<!-- CAMERA -->
+	<!-- ===================== -->
+	<key>NSCameraUsageDescription</key>
+	<string>This app requires camera access to capture documents and ID images.</string>
+
+	<!-- ===================== -->
+	<!-- PHOTO LIBRARY -->
+	<!-- ===================== -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>This app needs access to your photo library to select images for OCR processing.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>This app needs permission to save processed images to your photo library.</string>
+
+	<!-- ===================== -->
+	<!-- LOCATION -->
+	<!-- ===================== -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Your location is used to show nearby leads and incoming requests.</string>
+
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Your location is used to receive leads even when the app is in the background.</string>
+
+	<!-- Background location usage (iOS 11+) -->
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>Your location is used to receive leads even when the app is in the background.</string>
+
+	<!-- Background modes for location and notifications -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+		<string>background-fetch</string>
+		<string>remote-notification</string>
+		<string>background-processing</string>
+	</array>
+
+	<!-- Background app refresh -->
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.ocrcaptureproject.location-update</string>
+		<string>com.ocrcaptureproject.notification-sync</string>
+	</array>
+
+	<!-- ===================== -->
+	<!-- NOTIFICATIONS -->
+	<!-- ===================== -->
+	<key>NSUserNotificationUsageDescription</key>
+	<string>Notifications are used to alert you about new leads and incoming requests.</string>
+
+	<!-- ===================== -->
+	<!-- MICROPHONE (optional – remove if unused) -->
+	<!-- ===================== -->
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Microphone access is required for voice input and recordings.</string>
+
+	<!-- ===================== -->
+	<!-- CONTACTS (optional) -->
+	<!-- ===================== -->
+	<key>NSContactsUsageDescription</key>
+	<string>Contacts access is used to help identify and connect with leads.</string>
+
+	<!-- ===================== -->
+	<!-- FACE ID (optional) -->
+	<!-- ===================== -->
+	<key>NSFaceIDUsageDescription</key>
+	<string>Face ID is used to securely authenticate your access.</string>
+
+	<!-- ===================== -->
+	<!-- BLUETOOTH (optional) -->
+	<!-- ===================== -->
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Bluetooth access is required to connect with nearby devices.</string>
+
+	<!-- ===================== -->
+	<!-- UI CONFIG -->
+	<!-- ===================== -->
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+
+	<!-- ===================== -->
+	<!-- CUSTOM FONTS -->
+	<!-- ===================== -->
+	<key>UIAppFonts</key>
+	<array>
+		<string>MaterialCommunityIcons.ttf</string>
+		<string>FontAwesome.ttf</string>
+		<string>AntDesign.ttf</string>
+	</array>
+
+</dict>
+</plist>

@@ -1,0 +1,51 @@
+# ------------------------------------------------------------
+# Podfile for OCRCaptureProject
+# React Native 0.83 + Hermes + Firebase + iOS 16+
+# ------------------------------------------------------------
+
+require_relative '../node_modules/react-native/scripts/react_native_pods'
+require_relative '../node_modules/react-native-permissions/scripts/setup'
+
+platform :ios, min_ios_version_supported
+
+prepare_react_native_project!
+
+# ✅ Firebase + RN 0.83 SAFE FLAG
+$RNFirebaseAsStaticFramework = true
+
+# ------------------------------------------------------------
+# react-native-permissions
+# ------------------------------------------------------------
+setup_permissions([
+  'Camera',
+  'Notifications',
+  'LocationAccuracy',
+  'LocationAlways',
+  'LocationWhenInUse',
+  'PhotoLibrary',
+])
+
+# ------------------------------------------------------------
+# Frameworks (STATIC – REQUIRED)
+# ------------------------------------------------------------
+use_frameworks! :linkage => :static
+
+# ------------------------------------------------------------
+# App Target
+# ------------------------------------------------------------
+target 'OCRCaptureProject' do
+  config = use_native_modules!
+
+  use_react_native!(
+    :path => config[:reactNativePath],
+    :app_path => "#{Pod::Config.instance.installation_root}/.."
+  )
+
+  post_install do |installer|
+    react_native_post_install(
+      installer,
+      config[:reactNativePath],
+      :mac_catalyst_enabled => false
+    )
+  end
+end
